@@ -1,0 +1,23 @@
+name: Log in with Spotify JS
+
+on: [workflow_dispatch, push, pull_request]
+
+# The build job commits the compiled bundles back to the main branch.
+permissions:
+  contents: write
+
+jobs:
+  run:
+    uses: flarum/framework/.github/workflows/REUSABLE_frontend.yml@2.x
+    with:
+      enable_bundlewatch: false
+      enable_prettier: true
+      enable_typescript: true
+
+      # `typescript-coverage-report` has not been released for TypeScript 5.
+      type_coverage_script: ''
+
+      frontend_directory: ./js
+      backend_directory: .
+      js_package_manager: npm
+      main_git_branch: main
