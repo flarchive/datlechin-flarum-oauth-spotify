@@ -2,13 +2,14 @@
 
 > **Read-only archive of released versions of datlechin/flarum-oauth-spotify.** Not for installation: use [Packagist](https://packagist.org/packages/datlechin/flarum-oauth-spotify) or the [upstream repository](https://github.com/datlechin/flarum-oauth-spotify).
 
-**0** versions archived · Latest: [`v2.0.0`](https://github.com/flarchive/datlechin-flarum-oauth-spotify/tree/archive/v2.0.0) · License: `MIT` · Flarum: `^2.0`
+**2** versions archived · Latest: [`v2.0.0`](https://github.com/flarchive/datlechin-flarum-oauth-spotify/tree/archive/v2.0.0) · License: `MIT` · Flarum: `^2.0`
 
 ## Archived Versions
 
 | Version | Released | Flarum | Source |
 |---|---|---|---|
-| — | — | — | — |
+| `v0.1.0` | 2023-09-09 | `^1.2.0` | [Browse](https://github.com/flarchive/datlechin-flarum-oauth-spotify/tree/archive/v0.1.0) |
+| `v2.0.0` | 2026-12-22 | `^2.0` | [Browse](https://github.com/flarchive/datlechin-flarum-oauth-spotify/tree/archive/v2.0.0) |
 
 Catalog entry: [packages/datlechin-flarum-oauth-spotify.json](https://github.com/flarchive/archive-index/blob/main/packages/datlechin-flarum-oauth-spotify.json)
 
